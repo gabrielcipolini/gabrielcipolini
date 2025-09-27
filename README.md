@@ -1,11 +1,12 @@
-# 👋 Olá! 
+# Seja bem-vindo(a)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/gabrielcipolini)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:gabrielcipolini@gmail.com)
+https://linkedin.com/in/gabrielcipolini
+
+gabrielcipolini@gmail.com
 
 ---
 
-## 🚀 Tecnologias que já trabalhei
+## Tecnologias que já trabalhei
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
@@ -17,7 +18,7 @@
 
 ---
 
-## 🌱 Atualmente estudando **DevOps**
+## Atualmente estudando **DevOps**
 
 Aprendendo sobre:
 - 📖 **Princípios do CALMS e da cultura de DevOps**
